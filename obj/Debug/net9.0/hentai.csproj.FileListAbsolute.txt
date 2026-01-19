@@ -1,0 +1,14 @@
+C:\Users\User\Documents\hentai\obj\Debug\net9.0\hentai.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\hentai\obj\Debug\net9.0\hentai.AssemblyInfoInputs.cache
+C:\Users\User\Documents\hentai\obj\Debug\net9.0\hentai.AssemblyInfo.cs
+C:\Users\User\Documents\hentai\obj\Debug\net9.0\hentai.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\hentai\bin\Debug\net9.0\hentai.exe
+C:\Users\User\Documents\hentai\bin\Debug\net9.0\hentai.deps.json
+C:\Users\User\Documents\hentai\bin\Debug\net9.0\hentai.runtimeconfig.json
+C:\Users\User\Documents\hentai\bin\Debug\net9.0\hentai.dll
+C:\Users\User\Documents\hentai\bin\Debug\net9.0\hentai.pdb
+C:\Users\User\Documents\hentai\obj\Debug\net9.0\hentai.dll
+C:\Users\User\Documents\hentai\obj\Debug\net9.0\refint\hentai.dll
+C:\Users\User\Documents\hentai\obj\Debug\net9.0\hentai.pdb
+C:\Users\User\Documents\hentai\obj\Debug\net9.0\hentai.genruntimeconfig.cache
+C:\Users\User\Documents\hentai\obj\Debug\net9.0\ref\hentai.dll
